@@ -1,0 +1,10 @@
+numbers = list(map(int, input("Enter numbers separated by spaces: ").split()))
+
+print("\n--- Number Analysis ---")
+print("Total numbers:", len(numbers))
+print("Sum:", sum(numbers))
+print("Average:", sum(numbers) / len(numbers))
+print("Maximum:", max(numbers))
+print("Minimum:", min(numbers))
+print("Even numbers:", [n for n in numbers if n % 2 == 0])
+print("Odd numbers:", [n for n in numbers if n % 2 != 0])
